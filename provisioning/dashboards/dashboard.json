@@ -1,0 +1,44 @@
+{
+  "annotations": {
+    "list": [
+      {
+        "builtIn": 1,
+        "datasource": { "type": "grafana", "uid": "-- Grafana --" },
+        "enable": true,
+        "hide": true,
+        "iconColor": "rgba(0, 211, 255, 1)",
+        "name": "Annotations & Alerts",
+        "type": "dashboard"
+      }
+    ]
+  },
+  "editable": true,
+  "fiscalYearStartMonth": 0,
+  "graphTooltip": 0,
+  "id": 1,
+  "links": [],
+  "panels": [
+    {
+      "datasource": { "type": "grafana-testdata-datasource", "uid": "trlxrdZVk" },
+      "gridPos": { "h": 10, "w": 24, "x": 0, "y": 0 },
+      "id": 1,
+      "options": {
+        "apiUrl": "https://api.coinbase.com/v2/prices/BTC-USD/spot",
+        "backgroundColor": "orange",
+        "fontSize": 28,
+        "seriesCountSize": "sm",
+        "showSeriesCount": false,
+        "text": "BITCOIN CANLI TAKİP"
+      },
+      "title": "Ferhat Demirtaş 2023502174 - Bitcoin Göstergesi",
+      "type": "mis233-mis233-panel",
+      "targets": [{ "refId": "A", "scenarioId": "random_walk" }]
+    }
+  ],
+  "refresh": "5s",
+  "schemaVersion": 42,
+  "time": { "from": "now-1h", "to": "now" },
+  "title": "Ferhat Demirtaş - MIS233 Final Project",
+  "uid": "a538aeff-5a8a-42a5-901c-938d896fdd6f",
+  "version": 2
+}
